@@ -1,0 +1,10 @@
+bin/
+obj/
+dumps/
+local_deps/
+.omx/
+
+*.user
+*.suo
+*.cache
+*.log
